@@ -1,0 +1,6 @@
+{
+  "name": "Kaushal Karma Portfolio",
+  "description": "Premium multi-cloud interactive portfolio and architecture sandbox for Kaushal Karma, DevOps & Cloud Engineer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
